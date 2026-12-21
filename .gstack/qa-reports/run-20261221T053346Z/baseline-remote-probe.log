@@ -1,0 +1,42 @@
+{
+  "emptyAndLoading": {
+    "homePendingCalloutWhileEmpty": 0,
+    "errors": []
+  },
+  "listErrorRetry": {
+    "errorText": "加载失败 |  | OS 系统暂时无法处理请求，请稍后重试。 |  | 重试",
+    "resolved": true,
+    "errors": []
+  },
+  "acceptConflict": {
+    "getCalls": 2,
+    "closedShown": true,
+    "errors": [],
+    "requests": [
+      "GET /customer_bugtags/portal/v1/projects/demo-project",
+      "GET /customer_bugtags/portal/v1/projects/demo-project/reports/103",
+      "POST /customer_bugtags/portal/v1/projects/demo-project/reports/103/acceptance",
+      "GET /customer_bugtags/portal/v1/projects/demo-project/reports/103"
+    ]
+  },
+  "acceptValidationStale": {
+    "stale": "验收人姓名不符合要求，请检查后重试。",
+    "errors": []
+  },
+  "doubleSubmitAndServerStatus": {
+    "disabled": true,
+    "postCount": 1,
+    "errors": [],
+    "requests": [
+      "GET /customer_bugtags/portal/v1/projects/demo-project",
+      "GET /customer_bugtags/portal/v1/projects/demo-project/reports/103",
+      "POST /customer_bugtags/portal/v1/projects/demo-project/reports/103/acceptance"
+    ]
+  },
+  "unauthorizedAndMissing": {
+    "errorText": "访问密钥无效或已失效，请重新输入。",
+    "stored": null,
+    "missingError": "项目不存在或专属链接有误。",
+    "errors": []
+  }
+}

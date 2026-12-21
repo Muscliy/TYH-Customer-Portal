@@ -1,0 +1,15 @@
+[WebServer] (node:71966) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:72015) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 1 worker
+
+  ✓  1 [chromium] › tests/e2e/portal.spec.ts:21:1 › 客户门户主流程：专用链接、共用密钥、问题需求入口、验收关单与状态同步 (24.6s)
+  ✓  2 [chromium] › tests/e2e/portal.spec.ts:112:1 › 项目密钥隔离：B 项目拒绝 A 项目密钥并展示独立项目 (9.2s)
+  ✓  3 [chromium] › tests/e2e/portal.spec.ts:132:3 › 窄屏布局 › 移动端页面无横向溢出，详情与验收弹窗可用 (13.5s)
+  ✓  4 [chromium] › tests/e2e/qa-regressions.spec.ts:15:3 › QA regressions › ISSUE-001/ISSUE-005 需求详情显示“需求描述”与本地模拟截图 (5.3s)
+  ✓  5 [chromium] › tests/e2e/qa-regressions.spec.ts:35:3 › QA regressions › ISSUE-002/ISSUE-004 验收弹窗焦点陷阱、焦点恢复与短视口可滚动 (8.1s)
+  ✓  6 [chromium] › tests/e2e/qa-regressions.spec.ts:101:3 › QA regressions › ISSUE-003 输入新访问密钥后旧错误提示立即消失 (7.7s)
+
+  6 passed (1.3m)

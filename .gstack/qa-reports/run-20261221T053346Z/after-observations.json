@@ -1,0 +1,88 @@
+{
+  "afterTypingErrorVisible": false,
+  "requestResult": {
+    "sectionHeadings": [
+      "需求描述",
+      "处理结果"
+    ],
+    "screenshotHeading": "截图",
+    "imgAlt": "需求截图：希望支持按班次汇总不良品数量",
+    "imgNaturalWidth": 960,
+    "hasLargeLink": 1
+  },
+  "bugResult": {
+    "sectionHeadings": [
+      "问题描述",
+      "处理结果"
+    ],
+    "imgAlt": "问题截图：扫码上料后工单状态未刷新",
+    "imgNaturalWidth": 960
+  },
+  "focusInitial": {
+    "id": "acceptor-name",
+    "tag": "INPUT"
+  },
+  "bodyOverflowOpen": "hidden",
+  "trail": [
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "label": "取消",
+      "inDialog": true
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "label": "确认验收通过",
+      "inDialog": true
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "label": "关闭",
+      "inDialog": true
+    },
+    {
+      "tag": "INPUT",
+      "id": "acceptor-name",
+      "label": "",
+      "inDialog": true
+    }
+  ],
+  "shiftWrap": {
+    "text": "确认验收通过",
+    "inDialog": true
+  },
+  "afterEscape": {
+    "tag": "BUTTON",
+    "text": "验收通过",
+    "bodyOverflow": ""
+  },
+  "afterAcceptFocus": {
+    "tag": "MAIN",
+    "className": "portal-main",
+    "bodyOverflow": ""
+  },
+  "mobile": {
+    "overflow320": 0,
+    "boxInitial": {
+      "x": 16,
+      "y": 16,
+      "width": 288,
+      "height": 360.390625
+    },
+    "backdropInfo": {
+      "scrollHeight": 392,
+      "clientHeight": 320
+    },
+    "cancelBox": {
+      "x": 33,
+      "y": 241.390625,
+      "width": 254,
+      "height": 42
+    },
+    "overflow320Dialog": 0
+  },
+  "consoleErrors": [],
+  "mErrors": []
+}

@@ -1,0 +1,88 @@
+{
+  "missing": {
+    "heading": "请使用项目专属链接进入",
+    "hasMockBanner": 1,
+    "demoCount": 2
+  },
+  "staleAccessErrorAfterTyping": "访问密钥无效或已失效，请重新输入。",
+  "detailSelectors": {
+    "imgCount": 0,
+    "screenshotTextCount": 0,
+    "sectionHeadings": [
+      "问题描述",
+      "处理结果"
+    ]
+  },
+  "requestSectionHeadings": [
+    "问题描述",
+    "处理结果"
+  ],
+  "failedHeadings": [
+    "问题描述",
+    "处理结果"
+  ],
+  "failedTimeline": [
+    "1\n待处理",
+    "2\n处理中",
+    "待验收\n未通过",
+    "4\n已关闭"
+  ],
+  "focusInitial": {
+    "id": "acceptor-name",
+    "tag": "INPUT"
+  },
+  "tabTrail": [
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "取消",
+      "inDialog": true
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "确认验收通过",
+      "inDialog": true
+    },
+    {
+      "tag": "BODY",
+      "id": "",
+      "text": "本地模拟模式当前展示浏览器内模拟数据，未",
+      "inDialog": false
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "Bugtags 客户门户示例项目 · d",
+      "inDialog": false
+    },
+    {
+      "tag": "BUTTON",
+      "id": "",
+      "text": "退出",
+      "inDialog": false
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "text": "首页",
+      "inDialog": false
+    }
+  ],
+  "focusAfterEscape": {
+    "tag": "A",
+    "id": "",
+    "text": "首页"
+  },
+  "overflow390": 0,
+  "overflow320": 0,
+  "overflow320Detail": 0,
+  "dialogBoxSmall": {
+    "x": 16,
+    "y": -20.1875,
+    "width": 288,
+    "height": 360.390625
+  },
+  "consoleErrors": [],
+  "mErrors": []
+}

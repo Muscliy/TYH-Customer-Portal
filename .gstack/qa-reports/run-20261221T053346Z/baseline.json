@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-21",
+  "url": "http://127.0.0.1:4199",
+  "healthScore": 95,
+  "issues": [
+    {
+      "id": "ISSUE-001",
+      "title": "需求详情误用“问题描述”标题",
+      "severity": "low",
+      "category": "content"
+    },
+    {
+      "id": "ISSUE-002",
+      "title": "验收弹窗缺少焦点陷阱与焦点恢复",
+      "severity": "medium",
+      "category": "accessibility"
+    },
+    {
+      "id": "ISSUE-003",
+      "title": "编辑输入时旧错误提示未清除",
+      "severity": "low",
+      "category": "ux"
+    },
+    {
+      "id": "ISSUE-004",
+      "title": "短视口下验收弹窗顶部被裁切且不可滚动",
+      "severity": "medium",
+      "category": "visual"
+    },
+    {
+      "id": "ISSUE-005",
+      "title": "详情页缺少上报截图展示",
+      "severity": "medium",
+      "category": "functional"
+    }
+  ],
+  "categoryScores": {
+    "console": 100,
+    "links": 100,
+    "visual": 92,
+    "functional": 92,
+    "ux": 97,
+    "content": 97,
+    "accessibility": 92
+  }
+}

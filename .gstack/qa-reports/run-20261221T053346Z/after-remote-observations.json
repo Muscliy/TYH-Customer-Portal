@@ -1,0 +1,34 @@
+{
+  "screenshotReady": {
+    "shotCalls": 1,
+    "loadingText": "截图\n在新窗口查看大图",
+    "imgInfo": {
+      "alt": "问题截图：扫码上料后工单状态未刷新",
+      "src": "blob:",
+      "naturalWidth": 480
+    },
+    "requests": [
+      "GET /customer_bugtags/portal/v1/projects/demo-project",
+      "GET /customer_bugtags/portal/v1/projects/demo-project/reports/103",
+      "GET /customer_bugtags/portal/v1/projects/demo-project/reports/103/screenshot"
+    ],
+    "errors": []
+  },
+  "screenshotRetry": {
+    "shotCalls": 2,
+    "recovered": true,
+    "errors": []
+  },
+  "screenshotUnauthorized": {
+    "stored": null,
+    "errorText": "访问密钥无效或已失效，请重新输入。",
+    "errors": []
+  },
+  "dialogErrorCleared": {
+    "errorAfterTyping": 0,
+    "dialogStillOpen": 1,
+    "errors": []
+  },
+  "remoteRequestHeading": "需求描述",
+  "remoteRequestHeadingErrors": []
+}
